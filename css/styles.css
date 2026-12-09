@@ -4178,3 +4178,4 @@ body:has(main > section.legal:first-child) .site-header.is-solid { background: v
 .pcl { background: var(--cream); }
 .pspot__card { background: var(--white); border: 1px solid var(--line); }
 .jname { font-style: italic; }
+.psh--plain::before { display: none; }
