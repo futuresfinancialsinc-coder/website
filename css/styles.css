@@ -3909,3 +3909,272 @@ body:has(main > section.legal:first-child) .site-header.is-solid { background: v
   .pt-partners__grid li { height: 100px; }
 }
 @media (prefers-reduced-motion: reduce) { .pt-partners__grid a { transition: none; } .pt-partners__grid a:hover, .pt-partners__grid a:focus-visible { transform: none; } }
+
+/* ===== Policy section v3 (hub, journal, briefs, op-eds, journal FAQ), 2026-12-09 =====
+   Brand green throughout. The soft "mesh" wash is used only as a section background. */
+.pmesh { position: relative; isolation: isolate; background:
+  radial-gradient(60% 85% at 0% 0%, rgba(55, 174, 79, 0.55), transparent 62%),
+  radial-gradient(55% 80% at 100% 10%, rgba(248, 163, 28, 0.55), transparent 64%),
+  radial-gradient(55% 70% at 85% 100%, rgba(32, 160, 140, 0.42), transparent 62%),
+  radial-gradient(50% 65% at 8% 100%, rgba(254, 224, 81, 0.6), transparent 60%),
+  radial-gradient(40% 50% at 50% 50%, rgba(255, 255, 255, 0.55), transparent 70%),
+  linear-gradient(120deg, #e3f3dc 0%, #fbf3dc 50%, #fde3c4 100%); }
+.pmesh::after { content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none; opacity: 0.14; mix-blend-mode: multiply;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.5 0 0 0 0 0.5 0 0 0 0 0.5 0 0 0 0.35 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"); }
+.ptitle { color: var(--green-900); font-size: clamp(2.2rem, 4.8vw, 3.5rem); line-height: 1.05; letter-spacing: -0.015em; margin: 0 0 1.2rem; }
+.ptitle .soft { color: var(--green-700); opacity: 0.55; }
+
+/* Hub hero: the site's title hero ("Policy" in gold) over the homepage-style photo collage */
+.pol-hero { background: var(--green-950); }
+.pol-hero .hero-collage__tint { opacity: 0.84; }
+.pol-hero .cu-hero__inner { position: relative; z-index: 2; }
+
+/* Intro: copy with About / Read tabs, photo with a frosted note */
+.pin { padding: clamp(4rem, 8vw, 6.5rem) 0; }
+.pin__grid { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr); gap: clamp(2rem, 5vw, 4.5rem); align-items: center; }
+.pin__tabs { display: flex; gap: 1.6rem; margin: 0 0 1.4rem; border-bottom: 1px solid rgba(25, 62, 32, 0.15); }
+.pin__tab { position: relative; border: 0; background: none; padding: 0 0 0.7rem; font: inherit; font-weight: 700; font-size: 1rem; color: var(--muted); cursor: pointer; }
+.pin__tab::after { content: ""; position: absolute; left: 0; right: 0; bottom: -1px; height: 2px; background: transparent; }
+.pin__tab[aria-selected="true"] { color: var(--green-900); }
+.pin__tab[aria-selected="true"]::after { background: var(--gold); }
+.pin__tab:hover { color: var(--green-800); }
+.pin__tab:focus-visible { outline: 3px solid var(--gold); outline-offset: 4px; }
+.pin__panel[hidden] { display: none; }
+.pin__panel p { color: var(--ink); font-size: clamp(1.05rem, 1.4vw, 1.18rem); line-height: 1.75; margin: 0 0 1.1rem; max-width: 40rem; }
+.pin__links { list-style: none; margin: 0; padding: 0; max-width: 34rem; }
+.pin__links li { border-bottom: 1px solid rgba(25, 62, 32, 0.14); }
+.pin__links a { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; padding: 1rem 0; text-decoration: none; color: var(--green-900); }
+.pin__links strong { font-family: var(--font-display); font-size: 1.3rem; }
+.pin__links span { color: var(--muted); font-size: 0.95rem; }
+.pin__links a:hover strong, .pin__links a:focus-visible strong { text-decoration: underline; text-decoration-color: var(--gold); text-underline-offset: 0.2em; }
+.pin__visual { position: relative; border-radius: 6px; overflow: hidden; aspect-ratio: 4 / 4.3; box-shadow: 0 26px 50px -30px rgba(18, 45, 25, 0.55); }
+.pin__visual img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.pin__visual::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(18, 45, 25, 0) 35%, rgba(18, 45, 25, 0.78)); }
+.pnote { position: relative; z-index: 1; display: flex; gap: 1rem; align-items: center; padding: 1.1rem 1.3rem; border-radius: 10px; background: rgba(255, 255, 255, 0.1); border: 1px solid rgba(255, 255, 255, 0.28); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); color: var(--white); font-size: 1.05rem; line-height: 1.5; margin: 0; }
+.pnote svg { flex: none; color: var(--gold-light); }
+.pin__visual .pnote { position: absolute; left: 1.2rem; right: 1.2rem; bottom: 1.2rem; }
+@media (max-width: 900px) { .pin__grid { grid-template-columns: 1fr; } .pin__visual { aspect-ratio: 16 / 11; } }
+
+/* Initiatives: two plain columns divided by a rule */
+.pli { padding: clamp(4rem, 8vw, 6rem) 0; background: var(--white); }
+.pli .ptitle { text-align: center; margin-bottom: clamp(2.4rem, 5vw, 3.6rem); }
+.pli__cols { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); max-width: 1120px; margin: 0 auto; }
+.pli__col { padding: 0 clamp(1.5rem, 4vw, 3.5rem); }
+.pli__col:first-child { padding-left: 0; border-right: 1px solid var(--line); }
+.pli__col:last-child { padding-right: 0; }
+.pli__chamber { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; margin: 0 0 1.6rem; padding-bottom: 0.8rem; border-bottom: 2px solid var(--green-700); }
+.pli__chamber h3 { margin: 0; font-size: clamp(1.5rem, 2.4vw, 1.85rem); color: var(--green-900); }
+.pli__chamber span { font-size: 0.78rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted); }
+.pli__img { display: block; border: 1px solid var(--line); border-radius: 6px; padding: 0.3rem 1rem 0; background: var(--white); transition: border-color 0.2s ease, box-shadow 0.2s ease; }
+.pli__img img { display: block; width: 100%; max-width: 340px; height: auto; margin: 0 auto; }
+.pli__img:hover, .pli__img:focus-visible { border-color: var(--gold); box-shadow: 0 12px 28px -18px rgba(18, 45, 25, 0.4); }
+.pli__img:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
+.pli__name { margin: 1.2rem 0 0.35rem; font-size: clamp(1.3rem, 2vw, 1.55rem); }
+.pli__name a { color: var(--green-800); text-decoration: none; }
+.pli__name a:hover, .pli__name a:focus-visible { text-decoration: underline; text-decoration-color: var(--gold); text-underline-offset: 0.18em; }
+.pli__desc { color: var(--ink); font-size: 1.02rem; line-height: 1.6; margin: 0; }
+.pli .pol-card__status { margin: 0 0 0.6rem; font-size: 0.92rem; }
+.pli__past { margin-top: 2rem; padding-top: 1.2rem; border-top: 1px solid var(--line); }
+.pli__pastlabel { display: block; font-size: 0.75rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted); margin-bottom: 0.6rem; }
+.pli__pastrow { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.3rem 0.9rem; }
+.pli__pastrow a { font-family: var(--font-display); font-weight: 700; color: var(--green-800); text-decoration: none; }
+.pli__pastrow a:hover, .pli__pastrow a:focus-visible { text-decoration: underline; text-decoration-color: var(--gold); }
+.pli__pastrow .pol-card__status { margin: 0; font-size: 0.85rem; }
+.pli__pastnote { margin: 0.3rem 0 0; color: var(--muted); font-size: 0.95rem; }
+@media (max-width: 860px) {
+  .pli__cols { grid-template-columns: 1fr; }
+  .pli__col, .pli__col:first-child, .pli__col:last-child { padding: 0; border-right: 0; }
+  .pli__col + .pli__col { margin-top: 3rem; }
+}
+
+/* Policy Research: photo band in brand green, three cards with a gold arrow button */
+.prs { position: relative; isolation: isolate; overflow: hidden; color: var(--white); padding: clamp(4rem, 8vw, 6.5rem) 0; background: var(--green-950); }
+.prs__bg { position: absolute; inset: 0; z-index: -2; width: 100%; height: 100%; object-fit: cover; filter: grayscale(0.6); }
+.prs::before { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(180deg, rgba(18, 45, 25, 0.86), rgba(18, 45, 25, 0.94)); }
+.prs__title { text-align: center; color: var(--white); font-size: clamp(2.2rem, 5vw, 3.5rem); margin: 0 0 clamp(2.2rem, 5vw, 3.4rem); }
+.prs__title .soft { color: rgba(255, 255, 255, 0.55); }
+.prs__grid { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(1rem, 2.5vw, 2rem); }
+.prs-card { display: flex; flex-direction: column; height: 100%; min-height: 320px; padding: clamp(1.4rem, 2.8vw, 2rem); border-radius: 12px; background: rgba(255, 255, 255, 0.04); border: 1px solid rgba(255, 255, 255, 0.18); color: var(--white); text-decoration: none; transition: border-color 0.25s ease, background 0.25s ease; }
+.prs-card:hover, .prs-card:focus-visible { border-color: rgba(254, 224, 81, 0.65); background: rgba(255, 255, 255, 0.07); }
+.prs-card:focus-visible { outline: 3px solid var(--gold-light); outline-offset: 4px; }
+.prs-card__n { font-family: var(--font-display); font-size: 1.2rem; color: rgba(255, 255, 255, 0.7); }
+.prs-card__name { font-family: var(--font-display); font-size: clamp(1.5rem, 2.5vw, 1.9rem); margin: 0.9rem 0 0.6rem; color: var(--gold-light); }
+.prs-card__desc { font-size: 1rem; line-height: 1.6; color: rgba(255, 255, 255, 0.86); margin-bottom: 1.6rem; }
+.prs-card__go { margin-top: auto; display: flex; align-items: center; justify-content: center; height: 58px; border-radius: 10px; background: var(--gold); color: var(--green-950); transition: background 0.2s ease; }
+.prs-card__go svg { width: 55%; max-width: 200px; height: 14px; }
+.prs-card:hover .prs-card__go, .prs-card:focus-visible .prs-card__go { background: var(--gold-light); }
+@media (max-width: 900px) { .prs__grid { grid-template-columns: 1fr; } .prs-card { min-height: 0; } }
+
+/* Contact your legislator */
+.pcl { padding: clamp(3.5rem, 7vw, 5.5rem) 0; }
+.pcl__panel { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr); gap: clamp(1.5rem, 4vw, 3rem); align-items: center; max-width: 1120px; margin: 0 auto; padding: clamp(2rem, 5vw, 3.4rem); border-radius: 12px; background: var(--green-800); color: var(--white); box-shadow: 0 30px 60px -36px rgba(18, 45, 25, 0.7); }
+.pcl__title { color: var(--white); font-size: clamp(2rem, 4.4vw, 3.1rem); line-height: 1.05; margin: 0 0 1rem; }
+.pcl__title em { color: var(--gold-light); }
+.pcl__text { color: rgba(255, 255, 255, 0.9); font-size: clamp(1.02rem, 1.4vw, 1.14rem); line-height: 1.65; margin: 0 0 1.7rem; max-width: 38rem; }
+.pcl__btn { display: inline-flex; align-items: center; gap: 0.7rem; padding: 1rem 1.8rem; border-radius: var(--radius-pill); background: var(--gold); color: var(--green-950); font-weight: 800; font-size: 1.08rem; text-decoration: none; transition: background 0.2s ease, transform 0.2s ease; }
+.pcl__btn:hover, .pcl__btn:focus-visible { background: var(--gold-light); transform: translateY(-2px); }
+.pcl__btn:focus-visible { outline: 3px solid var(--white); outline-offset: 3px; }
+.pcl__steps { list-style: none; margin: 0; padding: 0; counter-reset: s; }
+.pcl__steps li { counter-increment: s; display: flex; align-items: center; gap: 1rem; padding: 0.95rem 0; border-bottom: 1px solid rgba(255, 255, 255, 0.16); font-size: 1.02rem; }
+.pcl__steps li:last-child { border-bottom: 0; }
+.pcl__steps li::before { content: counter(s); flex: none; display: grid; place-items: center; width: 2rem; height: 2rem; border-radius: 50%; border: 1px solid var(--gold-light); color: var(--gold-light); font-weight: 700; font-family: var(--font-display); }
+@media (max-width: 860px) { .pcl__panel { grid-template-columns: 1fr; } }
+
+/* Sub-page hero: photo under the site's green tint, YIP-style quiet breadcrumb pills */
+.psh { position: relative; isolation: isolate; overflow: clip; color: var(--white); background: var(--green-950); padding: calc(var(--header-h) + clamp(2rem, 5vw, 3.5rem)) 0 clamp(3rem, 6vw, 4.5rem); }
+.psh__bg { position: absolute; inset: 0; z-index: -2; width: 100%; height: 100%; object-fit: cover; }
+.psh::before { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(100deg, rgba(18, 45, 25, 0.92) 0%, rgba(18, 45, 25, 0.8) 50%, rgba(18, 45, 25, 0.5) 100%); }
+.pcrumbs { display: flex; flex-wrap: wrap; gap: 0.5rem; list-style: none; margin: 0 0 clamp(1.8rem, 4vw, 2.6rem); padding: 0; }
+.pcrumbs a, .pcrumbs span { display: inline-flex; align-items: center; gap: 0.4rem; padding: 0.32rem 0.85rem; border: 1px solid rgba(255, 255, 255, 0.35); border-radius: var(--radius-pill); font-size: 0.7rem; font-weight: 600; letter-spacing: 0.04em; text-transform: uppercase; color: rgba(255, 255, 255, 0.85); text-decoration: none; line-height: 1.2; }
+.pcrumbs a:hover, .pcrumbs a:focus-visible { border-color: rgba(255, 255, 255, 0.7); color: var(--white); }
+.pcrumbs svg { width: 11px; height: 11px; opacity: 0.8; }
+.psh__title { color: var(--white); font-size: clamp(2.8rem, 7vw, 5.2rem); line-height: 1; letter-spacing: -0.02em; margin: 0 0 1.2rem; max-width: 16ch; }
+.psh__lede { color: rgba(255, 255, 255, 0.92); font-size: clamp(1.05rem, 1.5vw, 1.2rem); line-height: 1.7; max-width: 62ch; margin: 0; }
+.psh__lede a { color: var(--gold-light); text-underline-offset: 0.18em; }
+.psh .pnote { max-width: 30rem; margin-top: 2rem; }
+.pfaq { display: inline-flex; align-items: center; gap: 2.2rem; margin-top: 1.6rem; padding: 0.55rem 0.55rem 0.55rem 2rem; border-radius: var(--radius-pill); background: var(--gold); color: var(--green-950); font-weight: 800; font-size: clamp(1.1rem, 1.8vw, 1.35rem); text-decoration: none; transition: background 0.2s ease; }
+.pfaq span[aria-hidden] { display: grid; place-items: center; width: 3.4rem; height: 3.4rem; border-radius: var(--radius-pill); border: 1px solid rgba(18, 45, 25, 0.35); font-size: 1.4rem; }
+.pfaq:hover, .pfaq:focus-visible { background: var(--gold-light); }
+.pfaq:focus-visible { outline: 3px solid var(--white); outline-offset: 3px; }
+
+/* Listing sections stay hidden until they hold at least one item */
+.plist { padding: clamp(3.5rem, 7vw, 5rem) 0; }
+
+.plist__grid { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(1rem, 2.5vw, 2rem); }
+@media (max-width: 900px) { .plist__grid { grid-template-columns: 1fr; } }
+
+/* Journal FAQ: a document page */
+.pdoc { padding: clamp(3rem, 7vw, 5rem) 0 clamp(4rem, 8vw, 6rem); }
+.pdoc__paper { max-width: 820px; margin: 0 auto; background: var(--white); border: 1px solid var(--line); border-radius: 6px; padding: clamp(1.8rem, 5vw, 4rem); box-shadow: 0 30px 60px -40px rgba(18, 45, 25, 0.45); }
+.pdoc__paper h2 { font-size: clamp(1.4rem, 2.4vw, 1.75rem); color: var(--green-900); margin: 2.4rem 0 1rem; padding-bottom: 0.5rem; border-bottom: 2px solid var(--gold); }
+.pdoc__paper h2:first-child { margin-top: 0; }
+.pdoc__paper ol { margin: 0; padding-left: 1.3rem; }
+.pdoc__paper ol > li { margin-bottom: 1.3rem; padding-left: 0.3rem; }
+.pdoc__paper ol > li::marker { font-weight: 700; color: var(--green-700); }
+.pdoc__q { display: block; font-weight: 700; color: var(--green-900); font-size: 1.08rem; margin-bottom: 0.35rem; }
+.pdoc__paper p, .pdoc__paper li { color: var(--ink); line-height: 1.7; font-size: 1.02rem; }
+.pdoc__paper p { margin: 0; }
+.pdoc__paper ul { margin: 0.5rem 0 0; padding-left: 1.2rem; }
+.pdoc__paper ul li { margin-bottom: 0.3rem; }
+.pdoc__back { display: inline-block; margin-top: 2rem; font-weight: 700; text-decoration: none; color: var(--green-700); }
+@media (prefers-reduced-motion: reduce) { .prs-card, .pcl__btn, .pli__img, .pfaq { transition: none; } .pcl__btn:hover { transform: none; } }
+@media (max-width: 480px) { .pfaq { gap: 1rem; font-size: 1rem; padding-left: 1.3rem; } .pfaq span[aria-hidden] { width: 2.8rem; height: 2.8rem; } }
+
+/* ===== Policy v3 follow-ups, 2026-12-09: intro photo, past-bill thumbnails, sub-page intros, entry cards ===== */
+@media (min-width: 901px) { .pin__grid { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); } }
+.pin__photo { margin: 0; border-radius: 6px; overflow: hidden; box-shadow: 0 26px 50px -30px rgba(18, 45, 25, 0.55); }
+.pin__photo img { display: block; width: 100%; height: auto; }
+.pli__pastgrid { display: grid; grid-template-columns: 170px minmax(0, 1fr); gap: 1rem; align-items: center; }
+.pli__img--sm { padding: 0.25rem 0.5rem 0; }
+@media (max-width: 480px) { .pli__pastgrid { grid-template-columns: 1fr; } }
+
+/* Sub-page intro under the hero: big statement left, copy right */
+.pabout { padding: clamp(3.5rem, 7vw, 5.5rem) 0; }
+.pabout__grid { display: grid; grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr); gap: clamp(2rem, 5vw, 4.5rem); align-items: start; }
+.pabout__statement { margin: 0; padding-left: 1.4rem; border-left: 4px solid var(--gold); font-family: var(--font-display); font-weight: 700; font-size: clamp(1.7rem, 3.2vw, 2.5rem); line-height: 1.2; color: var(--green-900); }
+.pabout__body p { color: var(--ink); font-size: clamp(1.04rem, 1.4vw, 1.15rem); line-height: 1.75; margin: 0 0 1.1rem; }
+.pabout__body a { color: var(--green-700); text-decoration-color: var(--gold); text-underline-offset: 0.18em; }
+.pabout__body .pabout__note { display: flex; gap: 0.9rem; align-items: center; margin: 1.6rem 0 0; padding: 1rem 1.2rem; border-radius: 10px; background: var(--green-900); color: var(--white); font-size: 1rem; line-height: 1.5; }
+.pabout__note svg { flex: none; color: var(--gold-light); }
+@media (max-width: 860px) { .pabout__grid { grid-template-columns: 1fr; } }
+
+/* Entry cards (journal articles, briefs, op-eds) */
+.plist { background: var(--white); }
+.pentry { position: relative; display: flex; flex-direction: column; height: 100%; padding: clamp(1.2rem, 2.4vw, 1.6rem); border: 1px solid var(--line); border-radius: 12px; background: var(--white); color: var(--ink); text-decoration: none; transition: border-color 0.2s ease, box-shadow 0.2s ease; }
+.pentry:hover, .pentry:focus-visible { border-color: var(--gold); box-shadow: 0 18px 36px -24px rgba(18, 45, 25, 0.45); }
+.pentry:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
+.pentry__img { position: relative; display: block; margin: 0 0 1.2rem; border-radius: 8px; overflow: hidden; aspect-ratio: 16 / 9; }
+.pentry__img img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.pentry__title { font-family: var(--font-display); font-weight: 700; font-size: clamp(1.2rem, 1.8vw, 1.4rem); line-height: 1.3; color: var(--green-900); margin: 0 0 0.9rem; }
+.pentry:hover .pentry__title { text-decoration: underline; text-decoration-color: var(--gold); text-underline-offset: 0.18em; }
+.pentry__meta { display: flex; gap: 0.6rem; font-size: 0.76rem; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: var(--green-800); margin-bottom: 0.35rem; }
+.pentry__meta > span { color: var(--muted); font-weight: 600; min-width: 1.6rem; }
+.pentry__excerpt { margin-top: 0.7rem; font-size: 0.98rem; line-height: 1.6; color: var(--ink); }
+.pentry__more { margin-top: auto; padding-top: 1.1rem; font-weight: 700; font-size: 0.95rem; color: var(--green-700); }
+.pentry__more::after { content: " \2192"; }
+.pentry--text { border-top: 4px solid var(--green-700); }
+.pentry--journal { background: var(--green-50); }
+.pentry__issue { align-self: flex-start; margin-bottom: 0.9rem; padding: 0.25rem 0.7rem; border-radius: var(--radius-pill); background: var(--green-900); color: var(--gold-light); font-size: 0.72rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; }
+.psample { position: absolute; top: 0.8rem; right: 0.8rem; z-index: 1; padding: 0.2rem 0.6rem; border-radius: var(--radius-pill); background: var(--gold); color: var(--green-950); font-size: 0.68rem; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; }
+.pentry__img .psample { top: 0.6rem; right: 0.6rem; }
+@media (prefers-reduced-motion: reduce) { .pentry { transition: none; } }
+.pentry--text .psample { position: static; align-self: flex-start; margin-bottom: 0.8rem; }
+.pentry--journal .psample { position: static; margin-left: auto; }
+.pentry--journal { flex-direction: column; }
+.pentry__issue + .psample { align-self: flex-end; margin-top: -2.15rem; margin-bottom: 0.9rem; }
+
+/* ===== Policy round 3, 2026-12-09: squiggle phrases, bills, journal stack, briefs feature, op-eds band ===== */
+.squig { font-weight: 700; color: var(--green-900); padding-bottom: 0.22em;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 12' preserveAspectRatio='none'%3E%3Cpath d='M2 8 C 20 2, 30 11, 48 6 S 80 3, 96 7 S 112 9, 118 4' fill='none' stroke='%23f8a31c' stroke-width='3.2' stroke-linecap='round'/%3E%3C/svg%3E") left bottom / 100% 0.42em no-repeat; }
+.pin__panel strong { color: var(--green-800); }
+.pli__bill { margin-bottom: 0.4rem; }
+.pli__pastlabel { margin: 2.2rem 0 1rem; padding-top: 1.4rem; border-top: 1px solid var(--line); font-size: 0.78rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted); }
+.plist { padding: clamp(3rem, 6vw, 4.5rem) 0; }
+.plist .ptitle { margin: 0; }
+
+/* Journal: stacked sticky cards (motion from About Us) with display-type labels */
+.pj-stack { padding-top: clamp(3.5rem, 7vw, 5.5rem); }
+.pj-card__word { position: absolute; left: 0; top: 0; margin: 0; font-family: var(--font-display); font-weight: 800; font-size: clamp(2.2rem, 4.6vw, 3.9rem); line-height: 1; color: var(--gold-light); text-shadow: 0 4px 18px rgba(10, 30, 16, 0.55); max-width: 9ch; }
+@media (max-width: 860px) { .pj-card__word { font-size: 2.3rem; } }
+
+/* Briefs: photo with overlapping panel, then a numbered strip */
+.pbx { padding: clamp(3.5rem, 7vw, 6rem) 0; }
+.pbx__feature { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: center; }
+.pbx__photo { margin: 0; grid-column: 1 / 2; grid-row: 1; border-radius: 28px; overflow: hidden; aspect-ratio: 4 / 3.4; box-shadow: 0 30px 60px -36px rgba(18, 45, 25, 0.6); }
+.pbx__photo img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.pbx__panel { grid-column: 2 / 3; grid-row: 1; margin-left: -12%; position: relative; z-index: 1; background: var(--green-900); color: var(--white); border-radius: 28px; padding: clamp(1.8rem, 4vw, 3.2rem); box-shadow: 0 30px 60px -30px rgba(18, 45, 25, 0.7); }
+.pbx__title { font-size: clamp(1.8rem, 3.2vw, 2.6rem); line-height: 1.1; color: var(--white); margin: 0 0 1.2rem; }
+.pbx__title .squig { color: var(--gold-light); font-weight: 800; }
+.pbx__panel p { color: rgba(255, 255, 255, 0.9); font-size: clamp(1rem, 1.3vw, 1.1rem); line-height: 1.7; margin: 0 0 1rem; }
+.pbx__panel p:last-child { margin-bottom: 0; }
+.pbx__steps { list-style: none; padding: 0; margin: clamp(2.5rem, 5vw, 4rem) 0 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(1rem, 2.5vw, 2rem); }
+.pbx__steps li { display: flex; flex-direction: column; gap: 0.4rem; padding: 1.6rem 1.4rem; border-radius: 20px; background: rgba(255, 255, 255, 0.72); backdrop-filter: blur(6px); border: 1px solid rgba(255, 255, 255, 0.9); }
+.pbx__n { font-family: var(--font-display); font-weight: 800; font-size: 2.6rem; line-height: 1; color: var(--gold-dark); }
+.pbx__steps strong { font-family: var(--font-display); font-size: 1.25rem; color: var(--green-900); }
+.pbx__steps li > span:last-child { color: var(--ink); font-size: 0.98rem; line-height: 1.55; }
+@media (max-width: 860px) {
+  .pbx__feature { grid-template-columns: 1fr; }
+  .pbx__photo { grid-column: 1; aspect-ratio: 16 / 10; }
+  .pbx__panel { grid-column: 1; grid-row: 2; margin: -3rem 1rem 0; }
+  .pbx__steps { grid-template-columns: 1fr; }
+}
+
+/* Op-Eds: dark editorial band */
+.pox { padding: clamp(4rem, 8vw, 7rem) 0; }
+.pox__grid { display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(0, 0.65fr); gap: clamp(2rem, 5vw, 5rem); align-items: center; }
+.pox__main { position: relative; }
+.pox__mark { display: block; font-family: var(--font-display); font-weight: 800; font-size: clamp(6rem, 12vw, 9rem); line-height: 0.6; color: var(--gold); margin-bottom: 0.6rem; }
+.pox .pox__big { font-weight: 700; font-size: clamp(1.4rem, 2.6vw, 2.15rem); line-height: 1.3; color: var(--white); margin: 0 0 1.6rem; }
+.pox .pox__small { color: rgba(255, 255, 255, 0.82); font-size: clamp(1rem, 1.3vw, 1.12rem); line-height: 1.7; margin: 0; max-width: 46ch; }
+.pox__small a { color: var(--gold-light); text-underline-offset: 0.18em; }
+.pox__photo { margin: 0; border-radius: 24px; overflow: hidden; aspect-ratio: 4 / 5; transform: rotate(2deg); box-shadow: 0 30px 60px -30px rgba(0, 0, 0, 0.7); }
+.pox__photo img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.pox .pox__disclaim { margin: 1.6rem 0 0; color: rgba(255, 255, 255, 0.7); font-size: 0.92rem; line-height: 1.5; }
+@media (max-width: 860px) { .pox__grid { grid-template-columns: 1fr; } .pox__photo { aspect-ratio: 16 / 10; transform: none; } }
+
+/* ===== Policy round 4, 2026-12-09: text-only journal cards, policy spotlight ===== */
+.pj-card { min-height: clamp(380px, 40vw, 500px); }
+.pj-card__inner { position: relative; display: grid; grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr); gap: clamp(1.6rem, 5vw, 5rem); align-items: center; width: 100%; padding: clamp(2.4rem, 6vw, 5rem) clamp(1.6rem, 6vw, 5rem); }
+.pj-card__head { position: relative; }
+.pj-card__num { display: block; font-family: var(--font-display); font-weight: 800; font-size: clamp(5rem, 11vw, 9.5rem); line-height: 0.85; color: transparent; -webkit-text-stroke: 2px rgba(254, 224, 81, 0.55); margin-bottom: -0.15em; }
+.pj-card__title { position: relative; margin: 0; font-family: var(--font-display); font-weight: 800; font-size: clamp(2.4rem, 5vw, 4.4rem); line-height: 1; color: var(--gold-light); text-shadow: 0 4px 22px rgba(10, 30, 16, 0.45); }
+.pj-card__lead { margin: 0; font-size: clamp(1.3rem, 2.3vw, 2rem); line-height: 1.35; font-weight: 600; color: var(--white); }
+.pj-hl { color: var(--gold-light); font-weight: 800; padding-bottom: 0.18em;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 12' preserveAspectRatio='none'%3E%3Cpath d='M2 8 C 20 2, 30 11, 48 6 S 80 3, 96 7 S 112 9, 118 4' fill='none' stroke='%23f8a31c' stroke-width='3.2' stroke-linecap='round'/%3E%3C/svg%3E") left bottom / 100% 0.36em no-repeat; }
+.pj-card__tags { list-style: none; padding: 0; margin: clamp(1.4rem, 3vw, 2.2rem) 0 0; display: flex; flex-wrap: wrap; gap: 0.6rem; }
+.pj-card__tags li { padding: 0.45rem 1rem; border-radius: var(--radius-pill); border: 1.5px solid rgba(254, 224, 81, 0.7); color: var(--white); font-weight: 700; font-size: clamp(0.85rem, 1.1vw, 0.98rem); letter-spacing: 0.02em; background: rgba(18, 45, 25, 0.25); }
+@media (max-width: 860px) { .pj-card__inner { grid-template-columns: 1fr; gap: 1.2rem; } .pj-card__num { font-size: 4.5rem; } }
+
+.pspot { margin-top: clamp(2.5rem, 5vw, 4rem); }
+.pcl + .pspot { margin-top: 0; }
+.pspot__card { max-width: 1100px; margin: 0 auto; text-align: center; background: rgba(255, 255, 255, 0.92); border-radius: 28px; padding: clamp(2rem, 4vw, 3rem) clamp(1.4rem, 5vw, 4rem) clamp(2.2rem, 4vw, 3.2rem); box-shadow: 0 24px 50px -34px rgba(18, 45, 25, 0.45); }
+.pspot__photo { width: 112px; height: 112px; border-radius: 50%; object-fit: cover; object-position: center 25%; display: block; margin: 0 auto 1.2rem; border: 3px solid var(--gold); }
+.pspot__who { margin: 0 0 0.6rem; font-size: 0.82rem; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; color: var(--green-800); }
+.pspot__who span { color: var(--gold-dark); margin: 0 0.35rem; }
+.pspot__title { margin: 0 0 1.2rem; font-size: clamp(1.9rem, 3.4vw, 2.8rem); line-height: 1.1; color: var(--green-900); }
+.pspot__text { margin: 0 auto; max-width: 70ch; font-size: clamp(1rem, 1.3vw, 1.12rem); line-height: 1.75; color: var(--ink); }
+/* Round 5: no squiggles; Contact + spotlight on a plain background */
+.pj-hl { background: none; padding-bottom: 0; }
+.pcl { background: var(--cream); }
+.pspot__card { background: var(--white); border: 1px solid var(--line); }
+.jname { font-style: italic; }

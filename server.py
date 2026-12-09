@@ -12,6 +12,13 @@ class NoCacheHandler(http.server.SimpleHTTPRequestHandler):
         self.send_header("Expires", "0")
         super().end_headers()
 
+    def translate_path(self, path):
+        # Mirror Vercel cleanUrls: /policy-briefs serves policy-briefs.html
+        local = super().translate_path(path)
+        if not os.path.exists(local) and os.path.exists(local + ".html"):
+            return local + ".html"
+        return local
+
 
 if __name__ == "__main__":
     port = int(sys.argv[1]) if len(sys.argv) > 1 else int(os.environ.get("PORT", 8090))

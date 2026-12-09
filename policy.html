@@ -87,9 +87,12 @@
 
 <main id="main">
 
-  <section class="cu-hero cu-hero--title" data-hero>
-    <img class="cu-hero__img" src="images/visit/ecus-blue-ribbon.jpg" alt="" />
-    <div class="cu-hero__tint" role="presentation"></div>
+  <section class="cu-hero cu-hero--title pol-hero" data-hero>
+    <div class="hero-collage" aria-hidden="true">
+      <div class="hc-col" style="--w:0.666"><img class="hc-tile hc-a" src="images/policy/capitol-front.jpg" alt="" style="--h:0.75; object-position: center 40%;" /><img class="hc-tile hc-c" src="images/policy/legislature-engraving.jpg" alt="" style="--h:0.75;" /></div>
+      <div class="hc-col" style="--w:1.247"><img class="hc-tile hc-g" src="images/visit/officers-outside.jpg" alt="" style="--h:0.562; object-position: center 60%;" /><div class="hc-sub" style="--h:0.24"><img class="hc-tile hc-f" src="images/policy/capitol-rotunda.jpg" alt="" style="--ar:1;" /><img class="hc-tile hc-e" src="images/fox5-my9-interview-pair.jpg" alt="" style="--ar:1.6;" /><img class="hc-tile hc-b" src="images/policy/capitol-golden-hour.jpg" alt="" style="--ar:1.13; object-position: 60% center;" /></div></div>
+    </div>
+    <div class="hero-collage__tint" aria-hidden="true"></div>
     <div class="container cu-hero__inner">
       <h1 class="cu-hero__title">
         <span class="cu-hero__word">Policy</span>
@@ -97,45 +100,122 @@
     </div>
   </section>
 
-  <section class="why" aria-label="Why we work on policy">
-    <div class="container why__grid">
-      <h2 class="why__title"><img src="images/script-our-why.png" alt="" width="862" height="309" /><span class="sr-only">Our Why</span></h2>
-      <div class="why__text">
-        <p>Every student deserves the same financial education, no matter which school they attend or where they live.</p>
-        <p>We work with legislators, education leaders and school administrators to <span class="hl">close the loopholes that hold progress back</span>, so equal education and access are written into the rules for every student, not left to chance.</p>
+  <section class="pin pmesh" aria-labelledby="pin-title">
+    <div class="container pin__grid">
+      <div>
+        <h2 class="ptitle" id="pin-title">Our Policy Work</h2>
+        <div class="pin__tabs" role="tablist" aria-label="Our Policy Work">
+          <button class="pin__tab" role="tab" id="pin-t1" aria-controls="pin-p1" aria-selected="true">About</button>
+          <button class="pin__tab" role="tab" id="pin-t2" aria-controls="pin-p2" aria-selected="false" tabindex="-1">Read</button>
+        </div>
+        <div class="pin__panel" role="tabpanel" id="pin-p1" aria-labelledby="pin-t1">
+          <p>Futures Financials&rsquo; Policy Department is grounded in <strong>rigorous research</strong> and <strong>nonpartisan analysis</strong>. Policy briefs explain the bills shaping financial education, op-eds open the floor to balanced debate, and <em class="jname">The Journal of Futures Policy</em> publishes in-depth student research that aims to <strong>advance scholarly understanding and academia</strong>.</p>
+          <p>We bring that work to legislators, Board of Education members and school administrators, so <strong>equal financial education</strong> is written into the rules for every student.</p>
+        </div>
+        <div class="pin__panel" role="tabpanel" id="pin-p2" aria-labelledby="pin-t2" hidden>
+          <ul class="pin__links">
+            <li><a href="/policy-journal"><strong>The Journal of Futures Policy</strong><span>Journal</span></a></li>
+            <li><a href="/policy-briefs"><strong>Policy Briefs</strong><span>Bill Breakdowns</span></a></li>
+            <li><a href="/opinion-articles"><strong>Opinion Articles</strong><span>Op-Eds</span></a></li>
+          </ul>
+        </div>
+      </div>
+      <figure class="pin__photo">
+        <img src="images/visit/ecus-blue-ribbon.jpg" alt="Futures Financials volunteers giving a thumbs up beside the 2022 National Blue Ribbon School banner at Englewood Cliffs Upper School" width="1182" height="665" loading="lazy" />
+      </figure>
+    </div>
+  </section>
+
+  <section class="pli" id="start" aria-labelledby="pli-title">
+    <div class="container">
+      <h2 class="ptitle" id="pli-title">Policy Initiatives</h2>
+      <div class="pli__cols">
+        <div class="pli__col">
+          <div class="pli__chamber"><h3>Senate</h3><span>New Jersey Senate</span></div>
+          <div class="pli__bill">
+            <a class="pli__img" href="https://njleg.state.nj.us/bill-search/2026/S3462" target="_blank" rel="noopener" aria-label="Senate Bill No. 3462 on the New Jersey Legislature site (opens in a new tab)"><img src="images/policy/s3462-head.png" alt="" width="1100" height="320" /></a>
+            <h4 class="pli__name"><a href="https://njleg.state.nj.us/bill-search/2026/S3462" target="_blank" rel="noopener">Senate Bill No. 3462</a></h4>
+            <p class="pol-card__status pol-card__status--live">Reported favorably with committee amendments</p>
+            <p class="pli__desc">Requires a semester of financial literacy for every New Jersey high school student.</p>
+          </div>
+          <p class="pli__pastlabel">2024&ndash;2025 Session</p>
+          <div class="pli__bill">
+            <a class="pli__img" href="https://njleg.state.nj.us/bill-search/2024/S3497" target="_blank" rel="noopener" aria-label="Senate Bill No. 3497 on the New Jersey Legislature site (opens in a new tab)"><img src="images/policy/s3497-head.png" alt="" width="1100" height="320" loading="lazy" /></a>
+            <h4 class="pli__name"><a href="https://njleg.state.nj.us/bill-search/2024/S3497" target="_blank" rel="noopener">Senate Bill No. 3497</a></h4>
+            <p class="pol-card__status pol-card__status--died">Died in committee</p>
+            <p class="pli__desc">The first attempt. S-3462 carries it forward.</p>
+          </div>
+        </div>
+        <div class="pli__col">
+          <div class="pli__chamber"><h3>Assembly</h3><span>New Jersey General Assembly</span></div>
+          <div class="pli__bill">
+            <a class="pli__img" href="https://njleg.state.nj.us/bill-search/2026/A3123" target="_blank" rel="noopener" aria-label="Assembly Bill No. 3123 on the New Jersey Legislature site (opens in a new tab)"><img src="images/policy/a3123-head.png" alt="" width="1100" height="320" /></a>
+            <h4 class="pli__name"><a href="https://njleg.state.nj.us/bill-search/2026/A3123" target="_blank" rel="noopener">Assembly Bill No. 3123</a></h4>
+            <p class="pol-card__status pol-card__status--live">In the Assembly Education Committee</p>
+            <p class="pli__desc">The Assembly version of S-3462, making the course a graduation requirement.</p>
+          </div>
+          <p class="pli__pastlabel">2024&ndash;2025 Session</p>
+          <div class="pli__bill">
+            <a class="pli__img" href="https://njleg.state.nj.us/bill-search/2024/A4764" target="_blank" rel="noopener" aria-label="Assembly Bill No. 4764 on the New Jersey Legislature site (opens in a new tab)"><img src="images/policy/a4764-head.png" alt="" width="1100" height="320" loading="lazy" /></a>
+            <h4 class="pli__name"><a href="https://njleg.state.nj.us/bill-search/2024/A4764" target="_blank" rel="noopener">Assembly Bill No. 4764</a></h4>
+            <p class="pol-card__status pol-card__status--died">Died in committee</p>
+            <p class="pli__desc">The Assembly version of S-3497. A-3123 carries it forward.</p>
+          </div>
+        </div>
       </div>
     </div>
   </section>
 
-  <section class="pol" id="start">
+  <section class="prs" aria-labelledby="prs-title">
+    <img class="prs__bg" src="images/policy/rotunda-dome.jpg" alt="" aria-hidden="true" loading="lazy" />
     <div class="container">
-      <h2 class="pol__title">Policy Initiatives</h2>
-      <div class="pol__grid">
+      <h2 class="prs__title" id="prs-title"><span class="soft">Policy</span> Research</h2>
+      <ul class="prs__grid">
+        <li><a class="prs-card" href="/policy-journal">
+          <span class="prs-card__n">01.</span>
+          <span class="prs-card__name">Journal</span>
+          <span class="prs-card__desc"><em class="jname">The Journal of Futures Policy</em>, our journal of in-depth, student-written research on how money is taught, regulated and understood.</span>
+          <span class="prs-card__go"><svg viewBox="0 0 220 14" fill="none" aria-hidden="true" preserveAspectRatio="none"><path d="M0 7h214M206 1l8 6-8 6" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="sr-only">Open the journal</span></span>
+        </a></li>
+        <li><a class="prs-card" href="/policy-briefs">
+          <span class="prs-card__n">02.</span>
+          <span class="prs-card__name">Briefs</span>
+          <span class="prs-card__desc">Simple breakdowns of the bills and issues shaping financial education, so everyone is on the same page.</span>
+          <span class="prs-card__go"><svg viewBox="0 0 220 14" fill="none" aria-hidden="true" preserveAspectRatio="none"><path d="M0 7h214M206 1l8 6-8 6" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="sr-only">Read the briefs</span></span>
+        </a></li>
+        <li><a class="prs-card" href="/opinion-articles">
+          <span class="prs-card__n">03.</span>
+          <span class="prs-card__name">Op-Eds</span>
+          <span class="prs-card__desc">Opinion pieces from our members and the wider community on money, school and the policies in between.</span>
+          <span class="prs-card__go"><svg viewBox="0 0 220 14" fill="none" aria-hidden="true" preserveAspectRatio="none"><path d="M0 7h214M206 1l8 6-8 6" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="sr-only">Read the op-eds</span></span>
+        </a></li>
+      </ul>
+    </div>
+  </section>
 
-        <article class="pol-card">
-          <a class="pol-card__img" href="https://njleg.state.nj.us/bill-search/2026/S3462/bill-text?f=S3500&amp;n=3462_R1" target="_blank" rel="noopener" aria-label="Read Senate Bill No. 3462 on the New Jersey Legislature site (opens in a new tab)">
-            <img src="images/policy/s3462.png" alt="Senate Education Committee statement to Senate Bill No. 3462, 2026 to 2027 session" width="1400" height="720" />
-          </a>
-          <h2 class="pol-card__name"><a href="https://njleg.state.nj.us/bill-search/2026/S3462/bill-text?f=S3500&amp;n=3462_R1" target="_blank" rel="noopener">Senate Bill No. 3462</a></h2>
-          <p class="pol-card__status pol-card__status--live">Reported favorably with committee amendments</p>
-          <ul>
-            <li>We are working with policymakers, Board of Education members across New Jersey, law officials and school administrators to move it through the Senate Budget and Appropriations Committee, and attending hearings through this fall and winter.</li>
-            <li>Alongside it we are deploying New Jersey&rsquo;s first Student Financial Readiness Audit in partnership with the FLY Initiative. The statewide report will be published in spring 2027 with an S-3462 implementation summit to follow.</li>
-          </ul>
-        </article>
-
-        <article class="pol-card">
-          <a class="pol-card__img" href="https://www.njleg.state.nj.us/bill-search/2024/S3497/bill-text?f=S3500&amp;n=3497_I1" target="_blank" rel="noopener" aria-label="Read Senate Bill No. 3497 on the New Jersey Legislature site (opens in a new tab)">
-            <img src="images/policy/s3497.png" alt="Senate Education Committee statement to Senate Bill No. 3497, 2024 to 2025 session" width="1400" height="720" />
-          </a>
-          <h2 class="pol-card__name"><a href="https://www.njleg.state.nj.us/bill-search/2024/S3497/bill-text?f=S3500&amp;n=3497_I1" target="_blank" rel="noopener">Senate Bill No. 3497</a></h2>
-          <p class="pol-card__status pol-card__status--died">Died in committee</p>
-          <ul>
-            <li>Would have required every high school student in New Jersey to receive financial literacy instruction. It was referred to the Senate Budget and Appropriations Committee on December 5, 2024 and expired when the session ended. It did not pass, but it was the first attempt and it set up what S-3462 is now carrying.</li>
-          </ul>
-        </article>
-
+  <section class="pcl" id="contact" aria-labelledby="pcl-title">
+    <div class="container">
+      <div class="pcl__panel">
+        <div>
+          <h2 class="pcl__title" id="pcl-title">Contact Your Legislator</h2>
+          <p class="pcl__text">Good ideas only change things when they reach the people who write the laws. Use Democracy.io to find the lawmakers who represent you and send them a message, either personal or a template you reuse. The more often they hear from you, the more seriously they take the issue.</p>
+          <a class="pcl__btn" href="https://democracy.io/#/" target="_blank" rel="noopener">Find your legislator <span aria-hidden="true">&rarr;</span></a>
+        </div>
+        <ol class="pcl__steps">
+          <li>Enter your address and zip code</li>
+          <li>Choose the lawmakers you want to reach</li>
+          <li>Write your message and send it</li>
+        </ol>
       </div>
+    </div>
+
+    <div class="container pspot">
+      <article class="pspot__card">
+        <img class="pspot__photo" src="images/policy/aren-inan-spotlight.jpg" alt="Aren Inan" width="600" height="600" loading="lazy" />
+        <p class="pspot__who">Aren Inan <span aria-hidden="true">|</span> Director of Policy</p>
+        <h2 class="pspot__title" id="pspot-title">The Policy Spotlight Award</h2>
+        <p class="pspot__text">I am honored to receive this month&rsquo;s Policy Spotlight Award. I have built Futures Financials&rsquo; formal Policy Department and launched <em class="jname">The Journal of Futures Policy</em>, where 14 student researchers are now developing policy briefs, op-eds and full research papers for our first issue. Our Public Policy Team is active, and I plan to expand into additional teams, beginning with Domestic Policy. I look forward to publishing the Journal&rsquo;s first issue with my colleagues, broadening its reach, strengthening its output and establishing the Policy Department as a credible source of accessible, youth-led policy research.</p>
+      </article>
     </div>
   </section>
 
@@ -180,5 +260,26 @@
 </footer>
 
 <script src="js/main.js"></script>
+<script>
+(function () {
+  var tabs = [].slice.call(document.querySelectorAll('.pin__tab'));
+  function pick(t, focus) {
+    tabs.forEach(function (b) {
+      var on = b === t;
+      b.setAttribute('aria-selected', on ? 'true' : 'false');
+      b.tabIndex = on ? 0 : -1;
+      document.getElementById(b.getAttribute('aria-controls')).hidden = !on;
+    });
+    if (focus) t.focus();
+  }
+  tabs.forEach(function (b, i) {
+    b.addEventListener('click', function () { pick(b); });
+    b.addEventListener('keydown', function (e) {
+      var n = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0;
+      if (n) { e.preventDefault(); pick(tabs[(i + n + tabs.length) % tabs.length], true); }
+    });
+  });
+})();
+</script>
 </body>
 </html>
