@@ -4179,3 +4179,33 @@ body:has(main > section.legal:first-child) .site-header.is-solid { background: v
 .pspot__card { background: var(--white); border: 1px solid var(--line); }
 .jname { font-style: italic; }
 .psh--plain::before { display: none; }
+
+/* ---------- Alumni page ---------- */
+.alm .container { position: relative; }
+.alm-head { margin-bottom: clamp(2.5rem, 5vw, 3.5rem); }
+.alm-list { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(1.8rem, 3.5vw, 3rem); align-items: start; }
+.alm-card__photo { position: relative; margin: 0 0 2.8rem; }
+.alm-card__frame { border-radius: 18px; overflow: hidden; box-shadow: 0 24px 60px rgba(0, 0, 0, 0.35); }
+.alm-card__frame img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; }
+.alm-card__logo { position: absolute; right: -26px; bottom: -36px; width: clamp(130px, 12vw, 180px); height: clamp(130px, 12vw, 180px); display: flex; align-items: flex-end; justify-content: flex-end; filter: drop-shadow(0 6px 14px rgba(0, 0, 0, 0.45)); }
+.alm-card__logo img { display: block; width: 100%; height: 100%; object-fit: contain; }
+.alm-card__logo--empty { border: 2px dashed rgba(255, 255, 255, 0.45); border-radius: 50%; align-items: center; justify-content: center; color: rgba(255, 255, 255, 0.75); font-size: 0.85rem; font-weight: 700; filter: none; }
+.alm-ph { aspect-ratio: 4 / 5; display: flex; align-items: center; justify-content: center; background: rgba(255, 255, 255, 0.08); border: 2px dashed rgba(255, 255, 255, 0.35); border-radius: 18px; color: rgba(255, 255, 255, 0.7); font-weight: 600; letter-spacing: 0.04em; }
+.alm-card__now { margin: 0 0 0.35rem; font-family: var(--font-display, 'Playfair Display', Georgia, serif); font-size: clamp(1.25rem, 1.8vw, 1.55rem); font-weight: 700; line-height: 1.2; color: var(--gold-light); }
+.alm-card__name { color: var(--white); font-size: clamp(1.7rem, 2.6vw, 2.3rem); line-height: 1.08; margin: 0; }
+.alm-card__role { color: var(--gold-light); font-size: clamp(1rem, 1.3vw, 1.15rem); margin: 0.4rem 0 0.9rem; line-height: 1.3; }
+.alm-card__bio { color: rgba(255, 255, 255, 0.9); font-size: 1rem; line-height: 1.6; margin: 0; }
+.alm-schools h2 { text-align: center; margin: 0 0 clamp(2rem, 4vw, 3rem); }
+.alm-logos { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: clamp(2rem, 5vw, 4.5rem) clamp(1.5rem, 4vw, 3.5rem); align-items: center; }
+.alm-logo { display: flex; align-items: center; justify-content: center; height: clamp(120px, 16vw, 220px); }
+.alm-logo img { max-width: 100%; max-height: 100%; width: auto; height: auto; object-fit: contain; }
+.alm-logo--empty { border: 2px dashed var(--line); border-radius: 14px; color: var(--muted); font-size: 0.9rem; font-weight: 600; }
+.team-alumni { text-align: center; margin-top: clamp(3rem, 6vw, 4.5rem); }
+.team-alumni__btn { font-size: clamp(1.25rem, 2vw, 1.6rem); padding: 1.1rem 3.2rem; }
+@media (max-width: 900px) {
+  .alm-list { grid-template-columns: minmax(0, 1fr); max-width: 420px; gap: 3.5rem; }
+  .alm-logos { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+.alm-card__logo--wide { width: clamp(210px, 19vw, 270px); height: auto; right: -20px; bottom: -26px; padding: 0.7rem 0.9rem; background: #fff; border-radius: 14px; }
+.alm-card__logo--wide img { height: auto; }
+.alm-spot-h { font-family: var(--font-display); font-size: clamp(2rem, 3.4vw, 2.8rem); font-weight: 700; color: var(--gold-light); margin: clamp(1.5rem, 3vw, 2.5rem) 0 clamp(1.8rem, 3.5vw, 2.8rem); text-align: center; }
