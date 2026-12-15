@@ -23,10 +23,12 @@ The organization is run entirely by students. Its five executive officers are it
 - [Our Story](https://futuresfinancials.org/our-story): How Futures Financials started in 2022 and how it grew.
 - [Our Team](https://futuresfinancials.org/meet-the-team): The founder, the four co-founders, and their roles.
 - [Curricula](https://futuresfinancials.org/programs): The three flagship financial literacy curricula and how sessions are taught.
-- [Research](https://futuresfinancials.org/research): Published and working research papers by Futures Financials students.
+- [Research](https://futuresfinancials.org/research): The research program, with published papers by Futures Financials students and links to the journal and archive, academic affiliations and the journal FAQ.
+- [The Journal of Financial Health](https://futuresfinancials.org/research-journal): Journal of financial literacy, wellness, and empowerment (JFH).
+- [International Bureau of Financial Literacy Research](https://futuresfinancials.org/research-archive): The research archive (IBFLR), holding reports and working papers.
 - [Policy](https://futuresfinancials.org/policy): The Policy Department's work, the New Jersey financial education bills it supports (S-3462, A-3123), and how to contact a legislator.
 - [The Journal of Futures Policy](https://futuresfinancials.org/policy-journal): The Policy Department's nonpartisan journal of financial education policy.
-- [Journal FAQ](https://futuresfinancials.org/journal-faq): Publishing schedule, submissions and editorial policies for the Journal.
+- [Journal of Futures Policy FAQ](https://futuresfinancials.org/journal-faq): Publishing schedule, submissions and editorial policies for The Journal of Futures Policy.
 - [Policy Briefs](https://futuresfinancials.org/policy-briefs): Nonpartisan summaries of bills and issues in financial education.
 - [Opinion Articles](https://futuresfinancials.org/opinion-articles): Op-eds from members and the wider community.
 - [Impact](https://futuresfinancials.org/impact): Statistics, the countries served, and partner organizations.
